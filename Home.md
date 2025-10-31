@@ -408,8 +408,8 @@ This project is licensed under the **MIT License** — feel free to use and shar
 
 ### 💡 **Author**
 
-👤 **Your Name**
-📧 [[your.email@example.com](mailto:your.email@example.com)](mailto:your.email@example.com)
+👤 **Sulagna Pradhan**
+📧 [[infinityresources81@gmail.com](mailto:infinityresources81@gmail.com)](mailto:infinityresources81@gmail.com)
 ⭐ Star this repo if you found it helpful!
 
 ---
