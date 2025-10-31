@@ -2,16 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><p>That’s a great initiative 👏 — a <strong>C++ DSA Repository with GitHub Wiki</strong> is perfect for documenting your learning journey and helping others.</p>
 <p>Here’s a <strong>professional, complete GitHub Wiki structure and content</strong> you can use — tailored for a <strong>C++ From Scratch to Advanced DSA</strong> repository.</p>
-<hr>
-<h2>🏗️ Repository Name (example)</h2>
-<blockquote>
-<p><strong>CPP-DSA-Journey</strong><br>
-<em>From Basics to Advanced Data Structures &amp; Algorithms in C++</em></p>
-</blockquote>
-<hr>
-<h2>📘 GitHub Wiki Structure</h2>
-<p>You can create pages in your repository’s <strong>Wiki tab</strong> on GitHub using these suggested titles and content.</p>
-<hr>
+
 <h3>🧭 <strong>Home</strong></h3>
 <p><strong>Welcome to the C++ DSA Repository!</strong><br>
 This repository is dedicated to learning and mastering <strong>C++ programming</strong> and <strong>Data Structures &amp; Algorithms</strong> from scratch.</p>
