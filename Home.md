@@ -400,17 +400,12 @@ If you’d like to contribute:
 
 ---
 
-### 🏁 **License**
+### 💡 Author
 
-This project is licensed under the **MIT License** — feel free to use and share!
-
----
-
-### 💡 **Author**
-
-👤 **Sulagna Pradhan**
-📧 [[infinityresources81@gmail.com](mailto:infinityresources81@gmail.com)](mailto:infinityresources81@gmail.com)
+👤 **Sulagna Pradhan**  
+📧 [infinityresources81@gmail.com](mailto:infinityresources81@gmail.com)  
 ⭐ Star this repo if you found it helpful!
+
 
 ---
 
