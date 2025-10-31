@@ -1,110 +1,185 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><pre><code class="language-markdown">## 🧭 **Home**
 
-**Welcome to the C++ DSA Repository!**  
-This repository is dedicated to learning and mastering **C++ programming** and **Data Structures &amp; Algorithms** from scratch.
-
----
-
-### 🎯 **Goals**
-- Build strong C++ fundamentals  
-- Learn and implement all core data structures  
-- Understand and solve algorithms step-by-step  
-- Practice DSA problems with real logic  
-- Prepare for competitive programming and interviews  
-
----
-
-### 🧱 **1. C++ Basics**
-**Topics Covered:**
-- Syntax &amp; structure of a C++ program  
-- Input &amp; Output (cin, cout)  
-- Variables, Data Types, and Operators  
-- Conditional Statements &amp; Loops  
-- Functions and Recursion  
-- Arrays, Strings, and Pointers  
-
-📂 **Folder:** `/01_Basics/`  
-💡 **Tip:** Focus on writing small programs and understanding memory flow.
-
----
-
-### ⚙️ **2. Object-Oriented Programming (OOP)**
-**Topics Covered:**
-- Classes &amp; Objects  
-- Constructors &amp; Destructors  
-- Inheritance  
-- Polymorphism  
-- Encapsulation &amp; Abstraction  
-- Operator Overloading  
-
-📂 **Folder:** `/02_OOPs/`  
-💡 **Tip:** Practice small OOP-based projects like *Bank System* or *Library System*.
-
----
-
-### 🧮 **3. Data Structures**
-**Topics Covered:**
-- Arrays &amp; Strings (advanced)  
-- Linked List (Singly, Doubly, Circular)  
-- Stack &amp; Queue (Implementation + Applications)  
-- Trees (Binary, BST, Traversals)  
-- Heap, Hashing, Graphs  
-
-📂 **Folder:** `/03_Data_Structures/`  
-💡 **Tip:** Visualize operations (insert, delete, traverse) before coding.
-
----
-
-### 🧠 **4. Algorithms**
-**Topics Covered:**
-- Sorting Algorithms (Bubble, Merge, Quick, etc.)  
-- Searching (Linear, Binary Search)  
-- Recursion &amp; Backtracking  
-- Divide &amp; Conquer  
-- Dynamic Programming  
-- Greedy Algorithms  
-- Graph Algorithms (BFS, DFS, Dijkstra, etc.)  
-
-📂 **Folder:** `/04_Algorithms/`  
-💡 **Tip:** Focus on **time complexity**, **space optimization**, and **patterns**.
-
----
-
-### 🧩 **5. Advanced DSA &amp; Problem Solving**
-**Topics Covered:**
-- Segment Trees, Fenwick Trees  
-- Trie, Disjoint Set Union (DSU)  
-- Bit Manipulation  
-- Sliding Window, Two Pointer, Recursion Patterns  
-- Competitive Programming Problems  
-
-📂 **Folder:** `/05_Advanced_DSA/`
-
----
-
-### 🧾 **6. Interview &amp; Practice**
-**Content:**
-- Most asked DSA problems  
-- System Design introduction  
-- Problem-solving roadmap  
-- Coding platforms practice guide (LeetCode, GFG, Codeforces)
-
-📂 **Folder:** `/06_Interview_Preparation/`  
-💡 **Tip:** Solve at least 3 problems daily.
-
----
-
-### ⚡ **7. Setup &amp; Tools**
-**Environment Setup:**
-- Install MinGW or GCC  
-- Set up VS Code with C++ extensions  
-- Compile &amp; run commands:
-  ```bash
-  g++ filename.cpp -o filename.exe
-  ./filename.exe
+<h2>🧭 <strong>Home</strong></h2>
+<p><strong>Welcome to the C++ DSA Repository!</strong><br>
+This repository is dedicated to learning and mastering <strong>C++ programming</strong> and <strong>Data Structures &amp; Algorithms</strong> from scratch.</p>
+<hr>
+<h3>🎯 <strong>Goals</strong></h3>
+<ul>
+<li>
+<p>Build strong C++ fundamentals</p>
+</li>
+<li>
+<p>Learn and implement all core data structures</p>
+</li>
+<li>
+<p>Understand and solve algorithms step-by-step</p>
+</li>
+<li>
+<p>Practice DSA problems with real logic</p>
+</li>
+<li>
+<p>Prepare for competitive programming and interviews</p>
+</li>
+</ul>
+<hr>
+<h3>🧱 <strong>1. C++ Basics</strong></h3>
+<p><strong>Topics Covered:</strong></p>
+<ul>
+<li>
+<p>Syntax &amp; structure of a C++ program</p>
+</li>
+<li>
+<p>Input &amp; Output (cin, cout)</p>
+</li>
+<li>
+<p>Variables, Data Types, and Operators</p>
+</li>
+<li>
+<p>Conditional Statements &amp; Loops</p>
+</li>
+<li>
+<p>Functions and Recursion</p>
+</li>
+<li>
+<p>Arrays, Strings, and Pointers</p>
+</li>
+</ul>
+<p>📂 <strong>Folder:</strong> <code inline="">/01_Basics/</code><br>
+💡 <strong>Tip:</strong> Focus on writing small programs and understanding memory flow.</p>
+<hr>
+<h3>⚙️ <strong>2. Object-Oriented Programming (OOP)</strong></h3>
+<p><strong>Topics Covered:</strong></p>
+<ul>
+<li>
+<p>Classes &amp; Objects</p>
+</li>
+<li>
+<p>Constructors &amp; Destructors</p>
+</li>
+<li>
+<p>Inheritance</p>
+</li>
+<li>
+<p>Polymorphism</p>
+</li>
+<li>
+<p>Encapsulation &amp; Abstraction</p>
+</li>
+<li>
+<p>Operator Overloading</p>
+</li>
+</ul>
+<p>📂 <strong>Folder:</strong> <code inline="">/02_OOPs/</code><br>
+💡 <strong>Tip:</strong> Practice small OOP-based projects like <em>Bank System</em> or <em>Library System</em>.</p>
+<hr>
+<h3>🧮 <strong>3. Data Structures</strong></h3>
+<p><strong>Topics Covered:</strong></p>
+<ul>
+<li>
+<p>Arrays &amp; Strings (advanced)</p>
+</li>
+<li>
+<p>Linked List (Singly, Doubly, Circular)</p>
+</li>
+<li>
+<p>Stack &amp; Queue (Implementation + Applications)</p>
+</li>
+<li>
+<p>Trees (Binary, BST, Traversals)</p>
+</li>
+<li>
+<p>Heap, Hashing, Graphs</p>
+</li>
+</ul>
+<p>📂 <strong>Folder:</strong> <code inline="">/03_Data_Structures/</code><br>
+💡 <strong>Tip:</strong> Visualize operations (insert, delete, traverse) before coding.</p>
+<hr>
+<h3>🧠 <strong>4. Algorithms</strong></h3>
+<p><strong>Topics Covered:</strong></p>
+<ul>
+<li>
+<p>Sorting Algorithms (Bubble, Merge, Quick, etc.)</p>
+</li>
+<li>
+<p>Searching (Linear, Binary Search)</p>
+</li>
+<li>
+<p>Recursion &amp; Backtracking</p>
+</li>
+<li>
+<p>Divide &amp; Conquer</p>
+</li>
+<li>
+<p>Dynamic Programming</p>
+</li>
+<li>
+<p>Greedy Algorithms</p>
+</li>
+<li>
+<p>Graph Algorithms (BFS, DFS, Dijkstra, etc.)</p>
+</li>
+</ul>
+<p>📂 <strong>Folder:</strong> <code inline="">/04_Algorithms/</code><br>
+💡 <strong>Tip:</strong> Focus on <strong>time complexity</strong>, <strong>space optimization</strong>, and <strong>patterns</strong>.</p>
+<hr>
+<h3>🧩 <strong>5. Advanced DSA &amp; Problem Solving</strong></h3>
+<p><strong>Topics Covered:</strong></p>
+<ul>
+<li>
+<p>Segment Trees, Fenwick Trees</p>
+</li>
+<li>
+<p>Trie, Disjoint Set Union (DSU)</p>
+</li>
+<li>
+<p>Bit Manipulation</p>
+</li>
+<li>
+<p>Sliding Window, Two Pointer, Recursion Patterns</p>
+</li>
+<li>
+<p>Competitive Programming Problems</p>
+</li>
+</ul>
+<p>📂 <strong>Folder:</strong> <code inline="">/05_Advanced_DSA/</code></p>
+<hr>
+<h3>🧾 <strong>6. Interview &amp; Practice</strong></h3>
+<p><strong>Content:</strong></p>
+<ul>
+<li>
+<p>Most asked DSA problems</p>
+</li>
+<li>
+<p>System Design introduction</p>
+</li>
+<li>
+<p>Problem-solving roadmap</p>
+</li>
+<li>
+<p>Coding platforms practice guide (LeetCode, GFG, Codeforces)</p>
+</li>
+</ul>
+<p>📂 <strong>Folder:</strong> <code inline="">/06_Interview_Preparation/</code><br>
+💡 <strong>Tip:</strong> Solve at least 3 problems daily.</p>
+<hr>
+<h3>⚡ <strong>7. Setup &amp; Tools</strong></h3>
+<p><strong>Environment Setup:</strong></p>
+<ul>
+<li>
+<p>Install MinGW or GCC</p>
+</li>
+<li>
+<p>Set up VS Code with C++ extensions</p>
+</li>
+<li>
+<p>Compile &amp; run commands:</p>
+<pre><code class="language-bash">g++ filename.cpp -o filename.exe
+./filename.exe
 </code></pre>
+</li>
+</ul>
 <p><strong>Recommended Tools:</strong></p>
 <ul>
 <li>
@@ -153,114 +228,158 @@ Week | Topic | Status | Key Learnings
 <hr>
 <h3>🏁 <strong>License</strong></h3>
 <p>This project is licensed under the <strong>MIT License</strong> — feel free to use and share!</p>
-<pre><code></code></pre></body></html><!--EndFragment-->
+<hr>
+<p>✅ After saving, your name and email will appear correctly because Markdown text renders cleanly — not HTML.</p>
+<p>Would you like me to add a <strong>professional top banner + table of contents section</strong> to make it look like an official learning repo (like freeCodeCamp or GeeksforGeeks style)?</p></body></html><!--EndFragment-->
 </body>
-</html>````markdown
+</html>Perfect — now I see exactly what happened 👀
+
+You pasted **HTML code** (the first half of your message) directly into the GitHub Wiki or README editor.
+GitHub Wiki supports Markdown primarily — and it **escapes or sanitizes HTML tags** for security reasons.
+
+That’s why it’s ignoring your Markdown-style author section and still showing the old text like:
+
+> 👤 Your Name
+> 📧 [[your.email@example.com](mailto:your.email@example.com)](mailto:your.email@example.com)
+
+---
+
+### ✅ The Right Fix
+
+You need to **remove all HTML (`<html>`, `<body>`, `<p>`, `<strong>` etc.)**
+and use **pure Markdown** format instead.
+
+---
+
+### 🧩 Step-by-Step
+
+1. Open your GitHub Wiki or README.md → click ✏️ **Edit**
+2. Delete everything that looks like HTML (starts with `<html>` or `<p>` etc.)
+3. Paste this clean Markdown content 👇
+
+---
+
 ## 🧭 **Home**
 
-**Welcome to the C++ DSA Repository!**  
+**Welcome to the C++ DSA Repository!**
 This repository is dedicated to learning and mastering **C++ programming** and **Data Structures & Algorithms** from scratch.
 
 ---
 
 ### 🎯 **Goals**
-- Build strong C++ fundamentals  
-- Learn and implement all core data structures  
-- Understand and solve algorithms step-by-step  
-- Practice DSA problems with real logic  
-- Prepare for competitive programming and interviews  
+
+* Build strong C++ fundamentals
+* Learn and implement all core data structures
+* Understand and solve algorithms step-by-step
+* Practice DSA problems with real logic
+* Prepare for competitive programming and interviews
 
 ---
 
 ### 🧱 **1. C++ Basics**
-**Topics Covered:**
-- Syntax & structure of a C++ program  
-- Input & Output (cin, cout)  
-- Variables, Data Types, and Operators  
-- Conditional Statements & Loops  
-- Functions and Recursion  
-- Arrays, Strings, and Pointers  
 
-📂 **Folder:** `/01_Basics/`  
+**Topics Covered:**
+
+* Syntax & structure of a C++ program
+* Input & Output (cin, cout)
+* Variables, Data Types, and Operators
+* Conditional Statements & Loops
+* Functions and Recursion
+* Arrays, Strings, and Pointers
+
+📂 **Folder:** `/01_Basics/`
 💡 **Tip:** Focus on writing small programs and understanding memory flow.
 
 ---
 
 ### ⚙️ **2. Object-Oriented Programming (OOP)**
-**Topics Covered:**
-- Classes & Objects  
-- Constructors & Destructors  
-- Inheritance  
-- Polymorphism  
-- Encapsulation & Abstraction  
-- Operator Overloading  
 
-📂 **Folder:** `/02_OOPs/`  
+**Topics Covered:**
+
+* Classes & Objects
+* Constructors & Destructors
+* Inheritance
+* Polymorphism
+* Encapsulation & Abstraction
+* Operator Overloading
+
+📂 **Folder:** `/02_OOPs/`
 💡 **Tip:** Practice small OOP-based projects like *Bank System* or *Library System*.
 
 ---
 
 ### 🧮 **3. Data Structures**
-**Topics Covered:**
-- Arrays & Strings (advanced)  
-- Linked List (Singly, Doubly, Circular)  
-- Stack & Queue (Implementation + Applications)  
-- Trees (Binary, BST, Traversals)  
-- Heap, Hashing, Graphs  
 
-📂 **Folder:** `/03_Data_Structures/`  
+**Topics Covered:**
+
+* Arrays & Strings (advanced)
+* Linked List (Singly, Doubly, Circular)
+* Stack & Queue (Implementation + Applications)
+* Trees (Binary, BST, Traversals)
+* Heap, Hashing, Graphs
+
+📂 **Folder:** `/03_Data_Structures/`
 💡 **Tip:** Visualize operations (insert, delete, traverse) before coding.
 
 ---
 
 ### 🧠 **4. Algorithms**
-**Topics Covered:**
-- Sorting Algorithms (Bubble, Merge, Quick, etc.)  
-- Searching (Linear, Binary Search)  
-- Recursion & Backtracking  
-- Divide & Conquer  
-- Dynamic Programming  
-- Greedy Algorithms  
-- Graph Algorithms (BFS, DFS, Dijkstra, etc.)  
 
-📂 **Folder:** `/04_Algorithms/`  
+**Topics Covered:**
+
+* Sorting Algorithms (Bubble, Merge, Quick, etc.)
+* Searching (Linear, Binary Search)
+* Recursion & Backtracking
+* Divide & Conquer
+* Dynamic Programming
+* Greedy Algorithms
+* Graph Algorithms (BFS, DFS, Dijkstra, etc.)
+
+📂 **Folder:** `/04_Algorithms/`
 💡 **Tip:** Focus on **time complexity**, **space optimization**, and **patterns**.
 
 ---
 
 ### 🧩 **5. Advanced DSA & Problem Solving**
+
 **Topics Covered:**
-- Segment Trees, Fenwick Trees  
-- Trie, Disjoint Set Union (DSU)  
-- Bit Manipulation  
-- Sliding Window, Two Pointer, Recursion Patterns  
-- Competitive Programming Problems  
+
+* Segment Trees, Fenwick Trees
+* Trie, Disjoint Set Union (DSU)
+* Bit Manipulation
+* Sliding Window, Two Pointer, Recursion Patterns
+* Competitive Programming Problems
 
 📂 **Folder:** `/05_Advanced_DSA/`
 
 ---
 
 ### 🧾 **6. Interview & Practice**
-**Content:**
-- Most asked DSA problems  
-- System Design introduction  
-- Problem-solving roadmap  
-- Coding platforms practice guide (LeetCode, GFG, Codeforces)
 
-📂 **Folder:** `/06_Interview_Preparation/`  
+**Content:**
+
+* Most asked DSA problems
+* System Design introduction
+* Problem-solving roadmap
+* Coding platforms practice guide (LeetCode, GFG, Codeforces)
+
+📂 **Folder:** `/06_Interview_Preparation/`
 💡 **Tip:** Solve at least 3 problems daily.
 
 ---
 
 ### ⚡ **7. Setup & Tools**
+
 **Environment Setup:**
-- Install MinGW or GCC  
-- Set up VS Code with C++ extensions  
-- Compile & run commands:
+
+* Install MinGW or GCC
+* Set up VS Code with C++ extensions
+* Compile & run commands:
+
   ```bash
   g++ filename.cpp -o filename.exe
   ./filename.exe
-````
+  ```
 
 **Recommended Tools:**
 
@@ -300,9 +419,3 @@ If you’d like to contribute:
 
 ---
 
-### 🏁 **License**
-
-This project is licensed under the **MIT License** — feel free to use and share!
-
-```
-```
