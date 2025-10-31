@@ -1,7 +1,5 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>That’s a great initiative 👏 — a <strong>C++ DSA Repository with GitHub Wiki</strong> is perfect for documenting your learning journey and helping others.</p>
-<p>Here’s a <strong>professional, complete GitHub Wiki structure and content</strong> you can use — tailored for a <strong>C++ From Scratch to Advanced DSA</strong> repository.</p>
 
 <h3>🧭 <strong>Home</strong></h3>
 <p><strong>Welcome to the C++ DSA Repository!</strong><br>
